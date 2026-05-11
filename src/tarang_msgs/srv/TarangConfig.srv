@@ -1,0 +1,16 @@
+# Request
+string my_addr
+string dest_addr
+string channel
+string pan_id
+string baud_rate
+bool get_only
+---
+# Response
+bool success
+string message
+string my_addr
+string dest_addr
+string channel
+string pan_id
+string baud_rate
