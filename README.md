@@ -21,27 +21,13 @@ The module operates in transparent data mode by default but can be configured us
 
 | Command | Parameter | Purpose |
 | --- | --- | --- |
-| **ATNPI** | PAN ID | Defines the network ID. Only modules with the same PAN ID can communicate.
-
- |
-| **ATNCH** | Channel | Sets the frequency. Must match across all nodes in a network.
-
- |
-| **ATNMY** | Source Addr | The unique 16-bit ID for "this" module.
-
- |
-| **ATNDA** | Dest Addr | The ID of the target module. Set to `FFFF` for broadcast.
-
- |
-| **ATSBD** | Baud Rate | Sets the UART speed (e.g., `3` for 9600).
-
- |
-| **ATGWR** | Write | Saves current settings to non-volatile memory.
-
- |
-| **ATGEX** | Exit | Exits command mode and enters transparent data mode.
-
- |
+| **ATNPI** | PAN ID | Defines the network ID. Only modules with the same PAN ID can communicate.|
+| **ATNCH** | Channel | Sets the frequency. Must match across all nodes in a network.|
+| **ATNMY** | Source Addr | The unique 16-bit ID for "this" module.| 
+| **ATNDA** | Dest Addr | The ID of the target module. Set to `FFFF` for broadcast.| 
+| **ATSBD** | Baud Rate | Sets the UART speed (e.g., `3` for 9600).|
+| **ATGWR** | Write | Saves current settings to non-volatile memory.|
+| **ATGEX** | Exit | Exits command mode and enters transparent data mode.|
 
 
 ---
@@ -123,7 +109,7 @@ ros2 service call /tarang_node/config tarang_msgs/srv/TarangConfig "{my_addr: '1
 
 ---
 
-## 6. How to Change or Add a Protocol (COBS, MAVLink, etc.)
+## 6.  Updating the  Protocol (COBS, MAVLink, etc.)
 
 Because Serial UART is a continuous stream of bits, we must "frame" the data to know where a message starts and ends. 
 
